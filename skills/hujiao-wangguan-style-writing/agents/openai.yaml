@@ -1,0 +1,4 @@
+interface:
+  display_name: "呼叫网管风格写作"
+  short_description: "把素材写成高能游戏解说风格的视频文案"
+  default_prompt: "用呼叫网管风格把我给的素材写成一版高能、反转感强、适合短视频口播的游戏解说文案。"
